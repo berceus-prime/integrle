@@ -46,7 +46,7 @@ function renderMenu(game: Game): void {
     });
   $("days").innerHTML = P.map(
     (p, j) =>
-      `<button data-d="${String(j)}" aria-current="${String(j == i)}" class="${isSolved(state, j) ? "won" : ""}"><span class="n">${String(j + 1)}</span><span class="nm">${esc(p.name)}</span><small>${isSolved(state, j) ? "solved" : esc(p.src.startsWith("challenge") ? "challenge" : "")}</small></button>`,
+      `<button data-d="${String(j)}" aria-current="${String(j == i)}" class="${isSolved(state, j) ? "won" : ""}"><span class="n">${String(j + 1)}</span><span class="nm">${esc(p.name)}</span><small>${isSolved(state, j) ? "solved" : ""}</small></button>`,
   ).join("");
 }
 

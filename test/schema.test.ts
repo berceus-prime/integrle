@@ -6,7 +6,6 @@ import type { Step, Tile } from "../src/types";
 // tiles stay loosely typed so tests can plant invalid rule keys
 const valid = () => ({
   name: "Test",
-  src: "test",
   q: "\\int x\\,dx",
   segs: ["\\int x\\,dx", ""],
   ans: "\\frac{x^2}{2}+C",

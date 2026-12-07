@@ -1,7 +1,6 @@
 [
   {
     "name": "Warm-up",
-    "src": "slide 9",
     "q": "\\int\\left(x^3-\\frac{1}{x}\\right)dx",
     "segs": ["\\int\\left(x^3-\\frac{1}{x}\\right)dx", ""],
     "ans": "\\frac{x^4}{4}-\\ln|x|+C",
@@ -69,7 +68,6 @@
   },
   {
     "name": "Mixed bag",
-    "src": "slides 14–16",
     "q": "\\int\\left(6x^2+\\frac{4}{x}-5\\right)dx",
     "segs": ["\\int\\left(6x^2+\\frac{4}{x}-5\\right)dx", "", ""],
     "ans": "2x^3+4\\ln|x|-5x+C",
@@ -171,7 +169,6 @@
   },
   {
     "name": "Roots and powers",
-    "src": "slides 9, 16",
     "q": "\\int\\left(4\\sqrt{x}-\\frac{3}{x^2}\\right)dx",
     "segs": ["\\int\\left(4\\sqrt{x}-\\frac{3}{x^2}\\right)dx", ""],
     "ans": "\\frac{8}{3}x^{3/2}+\\frac{3}{x}+C",
@@ -259,7 +256,6 @@
   },
   {
     "name": "Inside out",
-    "src": "slide 25",
     "q": "\\int\\left((3x+1)^5+\\frac{1}{2x-7}\\right)dx",
     "segs": ["\\int\\left((3x+1)^5+\\frac{1}{2x-7}\\right)dx", ""],
     "ans": "\\frac{(3x+1)^6}{18}+\\frac12\\ln|2x-7|+C",
@@ -346,7 +342,6 @@
   },
   {
     "name": "Spot the f′/f",
-    "src": "slide 28",
     "q": "\\int\\frac{6x^2}{x^3+2}\\,dx",
     "segs": ["\\int\\frac{6x^2}{x^3+2}\\,dx"],
     "ans": "2\\ln|x^3+2|+C",
@@ -405,7 +400,6 @@
   },
   {
     "name": "By parts",
-    "src": "slide 22",
     "q": "\\int x\\ln x\\,dx",
     "segs": ["\\int x\\ln x\\,dx", ""],
     "ans": "\\frac{x^2}{2}\\ln x-\\frac{x^2}{4}+C",
@@ -472,7 +466,6 @@
   },
   {
     "name": "Exponential",
-    "src": "slides 8, 11, 14",
     "q": "\\int\\left(2^x+\\frac{1}{\\sin^2x}\\right)dx",
     "segs": ["\\int\\left(2^x+\\frac{1}{\\sin^2x}\\right)dx", ""],
     "ans": "\\frac{2^x}{\\ln 2}-\\mathrm{ctg}\\,x+C",
@@ -534,7 +527,6 @@
   },
   {
     "name": "Table work",
-    "src": "slides 11–15",
     "q": "\\int\\left(3\\sin x+\\frac{2}{\\cos^2x}-\\frac{1}{\\sqrt{1-x^2}}\\right)dx",
     "segs": [
       "\\int\\left(3\\sin x+\\frac{2}{\\cos^2x}-\\frac{1}{\\sqrt{1-x^2}}\\right)dx",
@@ -640,7 +632,6 @@
   },
   {
     "name": "Simplify first",
-    "src": "slide 16",
     "q": "\\int\\frac{2x^2-\\sqrt[3]{x}-3x}{x}\\,dx",
     "segs": ["\\int\\frac{2x^2-\\sqrt[3]{x}-3x}{x}\\,dx", "", ""],
     "ans": "x^2-3\\sqrt[3]{x}-3x+C",
@@ -741,7 +732,6 @@
   },
   {
     "name": "Divide it out",
-    "src": "slide 17",
     "q": "\\int\\frac{x^3+x+1}{1+x^2}\\,dx",
     "segs": ["\\int\\frac{x^3+x+1}{1+x^2}\\,dx", ""],
     "ans": "\\frac{x^2}{2}+\\mathrm{arctg}\\,x+C",
@@ -816,7 +806,6 @@
   },
   {
     "name": "Parts, two kinds",
-    "src": "slides 19–23",
     "q": "\\int\\left(xe^x+\\ln x\\right)dx",
     "segs": ["\\int\\left(xe^x+\\ln x\\right)dx", ""],
     "ans": "xe^x-e^x+x\\ln x-x+C",
@@ -904,7 +893,6 @@
   },
   {
     "name": "Shortcut forms",
-    "src": "slides 27–28",
     "q": "\\int\\left(\\frac{\\ln^2x}{x}+\\frac{x}{1+x^2}\\right)dx",
     "segs": ["\\int\\left(\\frac{\\ln^2x}{x}+\\frac{x}{1+x^2}\\right)dx", ""],
     "ans": "\\frac{\\ln^3x}{3}+\\frac12\\ln(1+x^2)+C",
@@ -979,7 +967,6 @@
   },
   {
     "name": "Linear arc",
-    "src": "slide 26",
     "q": "\\int\\frac{1}{9+25x^2}\\,dx",
     "segs": ["\\int\\frac{1}{9+25x^2}\\,dx"],
     "ans": "\\frac{1}{15}\\,\\mathrm{arctg}\\,\\frac{5x}{3}+C",
@@ -1052,7 +1039,6 @@
   },
   {
     "name": "Tangent trap",
-    "src": "challenge · slides 11, 27",
     "q": "\\int\\left(\\mathrm{tg}^2x+\\frac{\\cos x}{\\sin^3x}\\right)dx",
     "segs": [
       "\\int\\left(\\mathrm{tg}^2x+\\frac{\\cos x}{\\sin^3x}\\right)dx",
@@ -1158,7 +1144,6 @@
   },
   {
     "name": "Root trap",
-    "src": "challenge · slides 19, 25",
     "q": "\\int\\frac{x}{\\sqrt{x+1}}\\,dx",
     "segs": ["\\int\\frac{x}{\\sqrt{x+1}}\\,dx", ""],
     "ans": "2x\\sqrt{x+1}-\\frac43(x+1)^{3/2}+C",
@@ -1243,7 +1228,6 @@
   },
   {
     "name": "Arctg by parts",
-    "src": "challenge · slides 12, 17, 19",
     "q": "\\int x\\,\\mathrm{arctg}\\,x\\,dx",
     "segs": ["\\int x\\,\\mathrm{arctg}\\,x\\,dx", "", ""],
     "ans": "\\frac{x^2+1}{2}\\,\\mathrm{arctg}\\,x-\\frac{x}{2}+C",
@@ -1350,7 +1334,6 @@
   },
   {
     "name": "Exponential fraction",
-    "src": "challenge · slides 17, 28",
     "q": "\\int\\frac{e^{2x}}{e^x+1}\\,dx",
     "segs": ["\\int\\frac{e^{2x}}{e^x+1}\\,dx", ""],
     "ans": "e^x-\\ln\\left(e^x+1\\right)+C",
@@ -1435,7 +1418,6 @@
   },
   {
     "name": "Going in circles",
-    "src": "hard · slides 19–23, 25",
     "q": "\\int e^{2x}\\sin x\\,dx",
     "segs": ["\\int e^{2x}\\sin x\\,dx", ""],
     "ans": "\\frac{e^{2x}(2\\sin x-\\cos x)}{5}+C",
@@ -1510,7 +1492,6 @@
   },
   {
     "name": "Arctg, cubed",
-    "src": "hard · slides 12, 17, 19, 28",
     "q": "\\int x^2\\,\\mathrm{arctg}\\,x\\,dx",
     "segs": ["\\int x^2\\,\\mathrm{arctg}\\,x\\,dx", "", ""],
     "ans": "\\frac{x^3}{3}\\,\\mathrm{arctg}\\,x-\\frac{x^2}{6}+\\frac16\\ln(1+x^2)+C",
@@ -1637,7 +1618,6 @@
   },
   {
     "name": "Double trouble",
-    "src": "hard · slides 11, 16, 27–28",
     "q": "\\int\\left(\\frac{\\sin 2x}{\\sqrt{1+\\sin^2x}}+\\mathrm{tg}\\,x\\right)dx",
     "segs": [
       "\\int\\left(\\frac{\\sin 2x}{\\sqrt{1+\\sin^2x}}+\\mathrm{tg}\\,x\\right)dx",
@@ -1753,7 +1733,6 @@
   },
   {
     "name": "Hyperbolic disguise",
-    "src": "hard · slides 12, 17, 28",
     "q": "\\int\\frac{e^x+1}{e^x+e^{-x}}\\,dx",
     "segs": ["\\int\\frac{e^x+1}{e^x+e^{-x}}\\,dx", ""],
     "ans": "\\frac12\\ln\\left(e^{2x}+1\\right)+\\mathrm{arctg}\\,e^x+C",
@@ -1866,7 +1845,6 @@
   },
   {
     "name": "Arcsin, twice",
-    "src": "hard · slides 12, 19, 27",
     "q": "\\int\\left(\\arcsin x+\\frac{\\arcsin x}{\\sqrt{1-x^2}}\\right)dx",
     "segs": [
       "\\int\\left(\\arcsin x+\\frac{\\arcsin x}{\\sqrt{1-x^2}}\\right)dx",

@@ -34,7 +34,6 @@ export function dependencyOrder(steps: readonly Step[]): Step[] | null {
 export const PuzzleSchema: z.ZodType<Puzzle> = z
   .strictObject({
     name: z.string(),
-    src: z.string(),
     q: z.string(),
     segs: z.array(z.string()).min(1),
     ans: z.string(),

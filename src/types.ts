@@ -33,7 +33,6 @@ export interface Step {
 
 export interface Puzzle {
   name: string;
-  src: string;
   q: string;
   segs: string[];
   ans: string;
