@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "bun ./src/index.html",
-    "build": "bun build ./src/index.html --outdir dist --minify --external 'fonts/*' && cp -R node_modules/katex/dist/fonts dist/",
+    "dev": "bun --hot dev.ts",
+    "build": "bun build ./src/index.html --outdir dist --minify --external 'fonts/*' && cp -R node_modules/katex/dist/fonts dist/ && cp -R public/. dist/",
     "test": "bun test",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
@@ -14,7 +14,8 @@
     "deploy": "bun run build && wrangler deploy"
   },
   "dependencies": {
-    "katex": "0.16.9"
+    "katex": "0.16.9",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
