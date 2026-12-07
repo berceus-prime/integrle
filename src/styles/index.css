@@ -1,0 +1,6 @@
+@import "katex/dist/katex.min.css";
+@import "./base.css";
+@import "./menu.css";
+@import "./board.css";
+@import "./pad.css";
+@import "./kb.css";

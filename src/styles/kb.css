@@ -1,0 +1,66 @@
+.kb {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 4;
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+  padding: 8px max(8px, env(safe-area-inset-left))
+    max(10px, env(safe-area-inset-bottom));
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+}
+.kb[hidden] {
+  display: none;
+}
+.kr {
+  display: flex;
+  gap: 5px;
+  width: 100%;
+  max-width: 560px;
+  justify-content: center;
+}
+.kb button {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 52px;
+  border: 0;
+  border-radius: 6px;
+  background: light-dark(#dfe3ea, #2b2f38);
+  font-weight: 600;
+  font-size: 15px;
+  text-transform: uppercase;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  touch-action: manipulation;
+}
+.kb button.w {
+  flex: 1.5 1 0;
+  font-size: 12px;
+}
+.kb button:active {
+  background: var(--ink);
+  color: var(--bg);
+}
+.kb svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.kr .sp {
+  flex: 0.5 1 0;
+  visibility: hidden;
+}
+.kr .sp.wide {
+  flex: 2.5 1 0;
+}
+body.alephkb {
+  padding-bottom: 200px;
+}

@@ -1,0 +1,281 @@
+// Bun Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`share text snapshot: 1 Warm-up 1`] = `"∫(x^3 - 1/x)dx"`;
+
+exports[`share text snapshot: 1 Warm-up 2`] = `"(x^4)/4 - ln|x| + C"`;
+
+exports[`share text snapshot: 1 Warm-up 3`] = `
+"Integrle #1: Warm-up
+∫(x^3 - 1/x)dx
+
+1. Sum / difference: Split first: each term can now be integrated on its own.
+2. Power rule on x^3: Raise the power by one and divide by the new power.
+3. Reciprocal (1/x) rule on 1/x: ∫ 1/x dx = ln|x|, the one power the power rule can’t handle.
+
+= (x^4)/4 - ln|x| + C"
+`;
+
+exports[`share text snapshot: 2 Mixed bag 1`] = `"∫(6x^2 + 4/x - 5)dx"`;
+
+exports[`share text snapshot: 2 Mixed bag 2`] = `"2x^3 + 4 ln|x| - 5x + C"`;
+
+exports[`share text snapshot: 2 Mixed bag 3`] = `
+"Integrle #2: Mixed bag
+∫(6x^2 + 4/x - 5)dx
+
+1. Sum / difference: Split the sum into three separate integrals.
+2. Constant multiple on 6x^2: Pull the 6 outside the integral.
+3. Power rule on x^2: 6 · x³/3 = 2x³.
+4. Constant multiple on 4/x: Pull the 4 outside the integral.
+5. Reciprocal (1/x) rule on 1/x: ∫ 1/x dx = ln|x|.
+6. Constant on 5: The integral of a constant k is kx.
+
+= 2x^3 + 4 ln|x| - 5x + C"
+`;
+
+exports[`share text snapshot: 3 Roots and powers 1`] = `"∫(4√(x) - 3/(x^2))dx"`;
+
+exports[`share text snapshot: 3 Roots and powers 2`] = `"8/3x^(3/2) + 3/x + C"`;
+
+exports[`share text snapshot: 3 Roots and powers 3`] = `
+"Integrle #3: Roots and powers
+∫(4√(x) - 3/(x^2))dx
+
+1. Sum / difference: Split, and write roots and fractions as powers.
+2. Constant multiple on 4\\sqrt x: Pull the 4 out.
+3. Power rule on x^(1/2): 4 · x^(3/2) ÷ (3/2) = (8/3)x^(3/2).
+4. Constant multiple on 3/(x^2): Pull the 3 out.
+5. Power rule on x^(-2): −3 · x⁻¹ ÷ (−1) = +3/x. Watch the sign flip.
+
+= 8/3x^(3/2) + 3/x + C"
+`;
+
+exports[`share text snapshot: 4 Inside out 1`] = `"∫((3x + 1)^5 + 1/(2x - 7))dx"`;
+
+exports[`share text snapshot: 4 Inside out 2`] = `"((3x + 1)^6)/18 + 1/2 ln|2x - 7| + C"`;
+
+exports[`share text snapshot: 4 Inside out 3`] = `
+"Integrle #4: Inside out
+∫((3x + 1)^5 + 1/(2x - 7))dx
+
+1. Sum / difference: Split into two integrals.
+2. Linear inner on (3x + 1)^5: Linear inner function: integrate the outside, then divide by a = 3.
+3. Power rule on t^5: (1/3) · t⁶/6 with t = 3x + 1.
+4. Linear inner on 1/(2x - 7): Inner function 2x − 7 is linear: divide by a = 2.
+5. Reciprocal (1/x) rule on 1/t: ∫ 1/t dt = ln|t|.
+
+= ((3x + 1)^6)/18 + 1/2 ln|2x - 7| + C"
+`;
+
+exports[`share text snapshot: 5 Spot the f′/f 1`] = `"∫(6x^2)/(x^3 + 2) dx"`;
+
+exports[`share text snapshot: 5 Spot the f′/f 2`] = `"2 ln|x^3 + 2| + C"`;
+
+exports[`share text snapshot: 5 Spot the f′/f 3`] = `
+"Integrle #5: Spot the f′/f
+∫(6x^2)/(x^3 + 2) dx
+
+1. Constant multiple on (6x^2)/(x^3 + 2): Write 6x² = 2 · 3x² and pull the 2 out, so the top is exactly the derivative of the bottom.
+2. Logarithmic (f'/f) rule on (3x^2)/(x^3 + 2): ∫ f′/f dx = ln|f| with f = x³ + 2.
+
+= 2 ln|x^3 + 2| + C"
+`;
+
+exports[`share text snapshot: 6 By parts 1`] = `"∫ xln x dx"`;
+
+exports[`share text snapshot: 6 By parts 2`] = `"(x^2)/2 ln x - (x^2)/4 + C"`;
+
+exports[`share text snapshot: 6 By parts 3`] = `
+"Integrle #6: By parts
+∫ xln x dx
+
+1. By parts on u = ln x, dv = x dx: u = ln x simplifies when differentiated; dv = x dx is easy to integrate.
+2. Constant multiple on x/2: Pull the ½ out.
+3. Power rule on x: ½ · x²/2 = x²/4.
+
+= (x^2)/2 ln x - (x^2)/4 + C"
+`;
+
+exports[`share text snapshot: 7 Exponential 1`] = `"∫(2^x + 1/(sin^2x))dx"`;
+
+exports[`share text snapshot: 7 Exponential 2`] = `"(2^x)/(ln 2) - ctg x + C"`;
+
+exports[`share text snapshot: 7 Exponential 3`] = `
+"Integrle #7: Exponential
+∫(2^x + 1/(sin^2x))dx
+
+1. Sum / difference: Split into two table integrals.
+2. Exponential on 2^x: ∫ aˣ dx = aˣ / ln a.
+3. Trig basic on 1/(sin^2x): (ctg x)′ = −1/sin² x, so the integral is −ctg x.
+
+= (2^x)/(ln 2) - ctg x + C"
+`;
+
+exports[`share text snapshot: 8 Table work 1`] = `"∫(3 sin x + 2/(cos^2x) - 1/(√(1 - x^2)))dx"`;
+
+exports[`share text snapshot: 8 Table work 2`] = `"- 3 cos x + 2 tg x - arcsin x + C"`;
+
+exports[`share text snapshot: 8 Table work 3`] = `
+"Integrle #8: Table work
+∫(3 sin x + 2/(cos^2x) - 1/(√(1 - x^2)))dx
+
+1. Sum / difference: Split into three integrals.
+2. Constant multiple on 3 sin x: Pull the 3 out.
+3. Trig basic on sin x: ∫ sin x dx = −cos x.
+4. Constant multiple on 2/(cos^2x): Pull the 2 out.
+5. Trig basic on 1/(cos^2x): (tg x)′ = 1/cos² x.
+6. Arc basic on 1/(√(1 - x^2)): (arcsin x)′ = 1/√(1 − x²).
+
+= - 3 cos x + 2 tg x - arcsin x + C"
+`;
+
+exports[`share text snapshot: 9 Simplify first 1`] = `"∫(2x^2 - ∛(x) - 3x)/x dx"`;
+
+exports[`share text snapshot: 9 Simplify first 2`] = `"x^2 - 3∛(x) - 3x + C"`;
+
+exports[`share text snapshot: 9 Simplify first 3`] = `
+"Integrle #9: Simplify first
+∫(2x^2 - ∛(x) - 3x)/x dx
+
+1. Rewrite: Divide each term by x: 2x²/x = 2x, ∛x/x = x^(−2/3), 3x/x = 3.
+2. Sum / difference: Now the sum splits cleanly.
+3. Constant multiple on 2x: Pull the 2 out.
+4. Power rule on x: 2 · x²/2 = x².
+5. Power rule on x^(-2/3): x^(1/3) ÷ (1/3) = 3∛x.
+6. Constant on 3: ∫ 3 dx = 3x.
+
+= x^2 - 3∛(x) - 3x + C"
+`;
+
+exports[`share text snapshot: 10 Divide it out 1`] = `"∫(x^3 + x + 1)/(1 + x^2) dx"`;
+
+exports[`share text snapshot: 10 Divide it out 2`] = `"(x^2)/2 + arctg x + C"`;
+
+exports[`share text snapshot: 10 Divide it out 3`] = `
+"Integrle #10: Divide it out
+∫(x^3 + x + 1)/(1 + x^2) dx
+
+1. Rewrite: x³ + x = x(1 + x²), so the fraction becomes x + 1/(1 + x²).
+2. Sum / difference: Split into two integrals.
+3. Power rule on x: Power rule with n = 1.
+4. Arc basic on 1/(1 + x^2): (arctg x)′ = 1/(1 + x²).
+
+= (x^2)/2 + arctg x + C"
+`;
+
+exports[`share text snapshot: 11 Parts, two kinds 1`] = `"∫(xe^x + ln x)dx"`;
+
+exports[`share text snapshot: 11 Parts, two kinds 2`] = `"xe^x - e^x + xln x - x + C"`;
+
+exports[`share text snapshot: 11 Parts, two kinds 3`] = `
+"Integrle #11: Parts, two kinds
+∫(xe^x + ln x)dx
+
+1. Sum / difference: Split into two integrals.
+2. By parts on u = x, dv = e^x dx: Polynomial × exponential: let u = x so it disappears when differentiated.
+3. Exponential on e^x: ∫ eˣ dx = eˣ.
+4. By parts on u = ln x, dv = 1 dx: Write ln x as 1 · ln x: u = ln x, dv = 1 dx.
+5. Constant on 1: ∫ 1 dx = x.
+
+= xe^x - e^x + xln x - x + C"
+`;
+
+exports[`share text snapshot: 12 Shortcut forms 1`] = `"∫((ln^2x)/x + x/(1 + x^2))dx"`;
+
+exports[`share text snapshot: 12 Shortcut forms 2`] = `"(ln^3x)/3 + 1/2 ln(1 + x^2) + C"`;
+
+exports[`share text snapshot: 12 Shortcut forms 3`] = `
+"Integrle #12: Shortcut forms
+∫((ln^2x)/x + x/(1 + x^2))dx
+
+1. Sum / difference: Split into two integrals.
+2. Generalized power on ln^2x·1/x: f = ln x and f′ = 1/x, so ∫ f² f′ dx = f³/3.
+3. Constant multiple on x/(1 + x^2): Multiply and divide by 2 so the top is exactly (1 + x²)′.
+4. Logarithmic (f'/f) rule on 2x/(1 + x^2): ∫ f′/f dx = ln|f|, and 1 + x² is always positive.
+
+= (ln^3x)/3 + 1/2 ln(1 + x^2) + C"
+`;
+
+exports[`share text snapshot: 13 Linear arc 1`] = `"∫1/(9 + 25x^2) dx"`;
+
+exports[`share text snapshot: 13 Linear arc 2`] = `"1/15 arctg 5x/3 + C"`;
+
+exports[`share text snapshot: 13 Linear arc 3`] = `
+"Integrle #13: Linear arc
+∫1/(9 + 25x^2) dx
+
+1. Rewrite: Factor 9 out of the denominator: 9 + 25x² = 9(1 + (5x/3)²).
+2. Constant multiple on 1/9: Pull the 1/9 out.
+3. Linear inner on 5/3x: Linear inner 5x/3: divide by a = 5/3.
+4. Arc basic on 1/(1 + t^2): (1/9) · (3/5) = 1/15, and ∫ 1/(1 + t²) dt = arctg t.
+
+= 1/15 arctg 5x/3 + C"
+`;
+
+exports[`share text snapshot: 14 Tangent trap 1`] = `"∫(tg^2x + (cos x)/(sin^3x))dx"`;
+
+exports[`share text snapshot: 14 Tangent trap 2`] = `"tg x - x - 1/(2 sin^2x) + C"`;
+
+exports[`share text snapshot: 14 Tangent trap 3`] = `
+"Integrle #14: Tangent trap
+∫(tg^2x + (cos x)/(sin^3x))dx
+
+1. Sum / difference: Split into two integrals.
+2. Rewrite on tg^2x: tg² x = sin² x / cos² x = (1 − cos² x)/cos² x = 1/cos² x − 1.
+3. Sum / difference on 1/(cos^2x) - 1: Split the rewritten integrand.
+4. Trig basic on 1/(cos^2x): (tg x)′ = 1/cos² x.
+5. Constant on 1: ∫ 1 dx = x.
+6. Generalized power on sin^(-3)x·cos x: Read it as (sin x)⁻³ · cos x: f = sin x, f′ = cos x, α = −3, so the result is f⁻²/(−2).
+
+= tg x - x - 1/(2 sin^2x) + C"
+`;
+
+exports[`share text snapshot: 15 Root trap 1`] = `"∫x/(√(x + 1)) dx"`;
+
+exports[`share text snapshot: 15 Root trap 2`] = `"2x√(x + 1) - 4/3(x + 1)^(3/2) + C"`;
+
+exports[`share text snapshot: 15 Root trap 3`] = `
+"Integrle #15: Root trap
+∫x/(√(x + 1)) dx
+
+1. By parts on u = x, dv = dx/(√(x + 1)): u = x disappears when differentiated, and dv = (x + 1)^(−1/2) dx integrates to v = 2√(x + 1) by linear inner.
+2. Constant multiple on 2√(x + 1): Pull the 2 out.
+3. Linear inner on (x + 1)^(1/2): Inner function x + 1 is linear with a = 1.
+4. Power rule on t^(1/2): 2 · t^(3/2) ÷ (3/2) = (4/3)t^(3/2). This equals (2/3)√(x+1)(x − 2) if you simplify.
+
+= 2x√(x + 1) - 4/3(x + 1)^(3/2) + C"
+`;
+
+exports[`share text snapshot: 16 Arctg by parts 1`] = `"∫ x arctg x dx"`;
+
+exports[`share text snapshot: 16 Arctg by parts 2`] = `"(x^2 + 1)/2 arctg x - x/2 + C"`;
+
+exports[`share text snapshot: 16 Arctg by parts 3`] = `
+"Integrle #16: Arctg by parts
+∫ x arctg x dx
+
+1. By parts on u = arctg x, dv = x dx: arctg x has no table integral but a simple derivative, 1/(1 + x²), so it must be u.
+2. Constant multiple on (x^2)/(2(1 + x^2)): Pull the ½ out.
+3. Rewrite on (x^2)/(1 + x^2): x²/(1 + x²) = (1 + x² − 1)/(1 + x²) = 1 − 1/(1 + x²).
+4. Sum / difference on 1 - 1/(1 + x^2): Split into two integrals.
+5. Constant on 1: ∫ 1 dx = x.
+6. Arc basic on 1/(1 + x^2): ∫ 1/(1 + x²) dx = arctg x. Combined with the first term: (x² + 1)/2 · arctg x.
+
+= (x^2 + 1)/2 arctg x - x/2 + C"
+`;
+
+exports[`share text snapshot: 17 Exponential fraction 1`] = `"∫\\frace^(2x)e^x + 1 dx"`;
+
+exports[`share text snapshot: 17 Exponential fraction 2`] = `"e^x - ln(e^x + 1) + C"`;
+
+exports[`share text snapshot: 17 Exponential fraction 3`] = `
+"Integrle #17: Exponential fraction
+∫\\frace^(2x)e^x + 1 dx
+
+1. Rewrite: e^{2x} = eˣ(eˣ + 1) − eˣ, so the fraction equals eˣ − eˣ/(eˣ + 1).
+2. Sum / difference on e^x - (e^x)/(e^x + 1): Split into two integrals.
+3. Exponential on e^x: ∫ eˣ dx = eˣ.
+4. Logarithmic (f'/f) rule on (e^x)/(e^x + 1): The top is exactly (eˣ + 1)′, and eˣ + 1 > 0, so no absolute value is needed.
+
+= e^x - ln(e^x + 1) + C"
+`;

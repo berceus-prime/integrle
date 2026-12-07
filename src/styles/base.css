@@ -1,0 +1,56 @@
+/* VOICE everyday puzzle: crisp, playful, clear feedback
+   IDEA a homework sheet on graph paper, graded tile by tile like Wordle
+   PICTURE the board: the integral large, then the move trail (A) or guess grid (B)
+   COLOUR paper white / ink night, graph lines, Wordle green-yellow-grey for feedback, red pen accent
+   TYPE Archivo 800 display + Archivo text, KaTeX for the maths
+   LAYOUT laptop: board left, move keyboard right; phone: title, board, keyboard */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fff, #111318);
+  --ink: light-dark(#15171c, #eceef2);
+  --mut: light-dark(#5b616c, #9ba2ae);
+  --line: light-dark(#d9dfe8, #2a2e38);
+  --grid: light-dark(#eef2f8, #181b22);
+  --card: light-dark(#fff, #171a20);
+  --g: #3a9d4a;
+  --y: #d9a521;
+  --x: light-dark(#878d97, #4b505a);
+  --red: #e0412f;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+[hidden] {
+  display: none !important;
+}
+html,
+body {
+  margin: 0;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    16px/1.5 Archivo,
+    system-ui,
+    sans-serif;
+  overflow-x: clip;
+}
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+button:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
