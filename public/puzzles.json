@@ -1432,5 +1432,541 @@
         "why": "The top is exactly (eˣ + 1)′, and eˣ + 1 > 0, so no absolute value is needed."
       }
     ]
+  },
+  {
+    "name": "Going in circles",
+    "src": "hard · slides 19–23, 25",
+    "q": "\\int e^{2x}\\sin x\\,dx",
+    "segs": ["\\int e^{2x}\\sin x\\,dx", ""],
+    "ans": "\\frac{e^{2x}(2\\sin x-\\cos x)}{5}+C",
+    "tiles": [
+      {
+        "id": "b1",
+        "r": "b",
+        "t": "u=\\sin x,\\ dv=e^{2x}dx"
+      },
+      {
+        "id": "b2",
+        "r": "b",
+        "t": "u=\\cos x,\\ dv=e^{2x}dx"
+      },
+      {
+        "id": "w",
+        "r": "w",
+        "t": ""
+      },
+      {
+        "id": "bx",
+        "r": "b",
+        "t": "u=e^{2x},\\ dv=\\cos x\\,dx",
+        "bad": "Swapping the roles in round two just undoes round one, and you end up with I = I."
+      },
+      {
+        "id": "e",
+        "r": "e",
+        "t": "e^{2x}\\sin x",
+        "bad": "The table covers an exponential on its own, not multiplied by sin x."
+      },
+      {
+        "id": "t",
+        "r": "t",
+        "t": "\\sin x",
+        "bad": "sin x is multiplied by e^{2x}, so it can’t be integrated on its own here."
+      },
+      {
+        "id": "u",
+        "r": "u",
+        "t": "u=2x"
+      }
+    ],
+    "steps": [
+      {
+        "id": "b1",
+        "d": [],
+        "set": {
+          "0": "\\frac12e^{2x}\\sin x",
+          "1": "-\\frac12\\int e^{2x}\\cos x\\,dx"
+        },
+        "why": "u = sin x, dv = e^{2x} dx, so v = ½e^{2x} by linear inner."
+      },
+      {
+        "id": "b2",
+        "d": ["b1"],
+        "set": {
+          "1": "-\\frac14e^{2x}\\cos x-\\frac14\\int e^{2x}\\sin x\\,dx"
+        },
+        "why": "Keep the same roles: u = cos x, dv = e^{2x} dx. Since (cos x)′ = −sin x, the original integral comes back."
+      },
+      {
+        "id": "w",
+        "d": ["b2"],
+        "set": {
+          "0": "\\frac{e^{2x}(2\\sin x-\\cos x)}{5}",
+          "1": ""
+        },
+        "why": "Call the integral I: I = ½e^{2x} sin x − ¼e^{2x} cos x − ¼I. Solve for I: (5/4)I = …, so I = e^{2x}(2 sin x − cos x)/5."
+      }
+    ]
+  },
+  {
+    "name": "Arctg, cubed",
+    "src": "hard · slides 12, 17, 19, 28",
+    "q": "\\int x^2\\,\\mathrm{arctg}\\,x\\,dx",
+    "segs": ["\\int x^2\\,\\mathrm{arctg}\\,x\\,dx", "", ""],
+    "ans": "\\frac{x^3}{3}\\,\\mathrm{arctg}\\,x-\\frac{x^2}{6}+\\frac16\\ln(1+x^2)+C",
+    "tiles": [
+      {
+        "id": "b",
+        "r": "b",
+        "t": "u=\\mathrm{arctg}\\,x,\\ dv=x^2dx"
+      },
+      {
+        "id": "c",
+        "r": "c",
+        "t": "\\tfrac{x^3}{3(1+x^2)}"
+      },
+      {
+        "id": "w",
+        "r": "w",
+        "t": "\\tfrac{x^3}{1+x^2}"
+      },
+      {
+        "id": "s",
+        "r": "s",
+        "t": "x-\\tfrac{x}{1+x^2}"
+      },
+      {
+        "id": "p",
+        "r": "p",
+        "t": "x"
+      },
+      {
+        "id": "c2",
+        "r": "c",
+        "t": "\\tfrac{x}{1+x^2}"
+      },
+      {
+        "id": "f",
+        "r": "f",
+        "t": "\\tfrac{2x}{1+x^2}"
+      },
+      {
+        "id": "f2",
+        "r": "f",
+        "t": "\\tfrac{x^3}{1+x^2}",
+        "bad": "The top isn’t the derivative of the bottom (that would be 2x). Divide the polynomials first."
+      },
+      {
+        "id": "a",
+        "r": "a",
+        "t": "\\tfrac{x}{1+x^2}",
+        "bad": "There’s an x on top, so this isn’t the arctg table integral."
+      },
+      {
+        "id": "b2",
+        "r": "b",
+        "t": "u=x^2,\\ dv=\\mathrm{arctg}\\,x\\,dx",
+        "bad": "You can’t integrate arctg x on its own yet, so it can’t be dv."
+      },
+      {
+        "id": "u",
+        "r": "u",
+        "t": "u=1+x^2"
+      }
+    ],
+    "steps": [
+      {
+        "id": "b",
+        "d": [],
+        "set": {
+          "0": "\\frac{x^3}{3}\\,\\mathrm{arctg}\\,x",
+          "1": "-\\int\\frac{x^3}{3(1+x^2)}dx"
+        },
+        "why": "arctg x has a simple derivative, 1/(1 + x²), so it must be u. dv = x² dx gives v = x³/3."
+      },
+      {
+        "id": "c",
+        "d": ["b"],
+        "set": {
+          "1": "-\\frac13\\int\\frac{x^3}{1+x^2}dx"
+        },
+        "why": "Pull the ⅓ out."
+      },
+      {
+        "id": "w",
+        "d": ["c"],
+        "set": {
+          "1": "-\\frac13\\int\\left(x-\\frac{x}{1+x^2}\\right)dx"
+        },
+        "why": "x³ = x(1 + x²) − x, so x³/(1 + x²) = x − x/(1 + x²)."
+      },
+      {
+        "id": "s",
+        "d": ["w"],
+        "set": {
+          "1": "-\\frac13\\int x\\,dx",
+          "2": "+\\frac13\\int\\frac{x}{1+x^2}dx"
+        },
+        "why": "Split, and watch the sign: −⅓ · (−x/(1 + x²)) is positive."
+      },
+      {
+        "id": "p",
+        "d": ["s"],
+        "set": {
+          "1": "-\\frac{x^2}{6}"
+        },
+        "why": "⅓ · x²/2 = x²/6."
+      },
+      {
+        "id": "c2",
+        "d": ["s"],
+        "set": {
+          "2": "+\\frac16\\int\\frac{2x}{1+x^2}dx"
+        },
+        "why": "Multiply and divide by 2 so the top is exactly (1 + x²)′."
+      },
+      {
+        "id": "f",
+        "d": ["c2"],
+        "set": {
+          "2": "+\\frac16\\ln(1+x^2)"
+        },
+        "why": "∫ f′/f dx = ln|f|, and 1 + x² is always positive."
+      }
+    ]
+  },
+  {
+    "name": "Double trouble",
+    "src": "hard · slides 11, 16, 27–28",
+    "q": "\\int\\left(\\frac{\\sin 2x}{\\sqrt{1+\\sin^2x}}+\\mathrm{tg}\\,x\\right)dx",
+    "segs": [
+      "\\int\\left(\\frac{\\sin 2x}{\\sqrt{1+\\sin^2x}}+\\mathrm{tg}\\,x\\right)dx",
+      ""
+    ],
+    "ans": "2\\sqrt{1+\\sin^2x}-\\ln|\\cos x|+C",
+    "tiles": [
+      {
+        "id": "s",
+        "r": "s",
+        "t": ""
+      },
+      {
+        "id": "w",
+        "r": "w",
+        "t": "\\sin 2x"
+      },
+      {
+        "id": "h",
+        "r": "h",
+        "t": "(1+\\sin^2x)^{-1/2}\\cdot2\\sin x\\cos x"
+      },
+      {
+        "id": "w2",
+        "r": "w",
+        "t": "\\mathrm{tg}\\,x"
+      },
+      {
+        "id": "c",
+        "r": "c",
+        "t": "-1"
+      },
+      {
+        "id": "f",
+        "r": "f",
+        "t": "\\tfrac{-\\sin x}{\\cos x}"
+      },
+      {
+        "id": "t",
+        "r": "t",
+        "t": "\\mathrm{tg}\\,x",
+        "bad": "tg x isn’t in the basic table, only 1/cos² x is. Write it as sin x / cos x."
+      },
+      {
+        "id": "l",
+        "r": "l",
+        "t": "\\sin 2x",
+        "bad": "Linear inner would handle sin 2x alone, but here it’s divided by a root. Look for f′ instead."
+      },
+      {
+        "id": "f2",
+        "r": "f",
+        "t": "\\tfrac{\\sin 2x}{\\sqrt{1+\\sin^2x}}",
+        "bad": "The bottom is a root of f, not f itself. A power of f with f′ beside it is the generalized power rule."
+      },
+      {
+        "id": "u",
+        "r": "u",
+        "t": "u=\\cos x"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s",
+        "d": [],
+        "set": {
+          "0": "\\int\\frac{\\sin 2x}{\\sqrt{1+\\sin^2x}}dx",
+          "1": "+\\int\\mathrm{tg}\\,x\\,dx"
+        },
+        "why": "Split into two integrals."
+      },
+      {
+        "id": "w",
+        "d": ["s"],
+        "set": {
+          "0": "\\int\\left(1+\\sin^2x\\right)^{-1/2}\\cdot2\\sin x\\cos x\\,dx"
+        },
+        "why": "sin 2x = 2 sin x cos x, which is exactly (1 + sin² x)′. Write the root as a power."
+      },
+      {
+        "id": "h",
+        "d": ["w"],
+        "set": {
+          "0": "2\\sqrt{1+\\sin^2x}"
+        },
+        "why": "f = 1 + sin² x, α = −½: f^(1/2) ÷ (1/2) = 2√f."
+      },
+      {
+        "id": "w2",
+        "d": ["s"],
+        "set": {
+          "1": "+\\int\\frac{\\sin x}{\\cos x}dx"
+        },
+        "why": "tg x = sin x / cos x."
+      },
+      {
+        "id": "c",
+        "d": ["w2"],
+        "set": {
+          "1": "-\\int\\frac{-\\sin x}{\\cos x}dx"
+        },
+        "why": "Pull out −1 so the top is exactly (cos x)′ = −sin x."
+      },
+      {
+        "id": "f",
+        "d": ["c"],
+        "set": {
+          "1": "-\\ln|\\cos x|"
+        },
+        "why": "∫ f′/f dx = ln|f| with f = cos x."
+      }
+    ]
+  },
+  {
+    "name": "Hyperbolic disguise",
+    "src": "hard · slides 12, 17, 28",
+    "q": "\\int\\frac{e^x+1}{e^x+e^{-x}}\\,dx",
+    "segs": ["\\int\\frac{e^x+1}{e^x+e^{-x}}\\,dx", ""],
+    "ans": "\\frac12\\ln\\left(e^{2x}+1\\right)+\\mathrm{arctg}\\,e^x+C",
+    "tiles": [
+      {
+        "id": "w",
+        "r": "w",
+        "t": ""
+      },
+      {
+        "id": "s",
+        "r": "s",
+        "t": ""
+      },
+      {
+        "id": "c",
+        "r": "c",
+        "t": "\\tfrac{e^{2x}}{e^{2x}+1}"
+      },
+      {
+        "id": "f",
+        "r": "f",
+        "t": "\\tfrac{2e^{2x}}{e^{2x}+1}"
+      },
+      {
+        "id": "u",
+        "r": "u",
+        "t": "u=e^x"
+      },
+      {
+        "id": "a",
+        "r": "a",
+        "t": "\\tfrac{1}{1+t^2}"
+      },
+      {
+        "id": "f2",
+        "r": "f",
+        "t": "\\tfrac{e^x+1}{e^x+e^{-x}}",
+        "bad": "(eˣ + e⁻ˣ)′ = eˣ − e⁻ˣ, which isn’t the top. Clear the e⁻ˣ first."
+      },
+      {
+        "id": "f3",
+        "r": "f",
+        "t": "\\tfrac{e^x}{e^{2x}+1}",
+        "bad": "(e^{2x} + 1)′ = 2e^{2x}, not eˣ. This one is arctg in disguise."
+      },
+      {
+        "id": "e",
+        "r": "e",
+        "t": "e^{-x}",
+        "bad": "The table integrates exponentials, not fractions with them in the denominator."
+      },
+      {
+        "id": "u2",
+        "r": "u",
+        "t": "u=e^{2x}+1"
+      }
+    ],
+    "steps": [
+      {
+        "id": "w",
+        "d": [],
+        "set": {
+          "0": "\\int\\frac{e^{2x}+e^x}{e^{2x}+1}dx"
+        },
+        "why": "Multiply the top and bottom by eˣ to clear e⁻ˣ."
+      },
+      {
+        "id": "s",
+        "d": ["w"],
+        "set": {
+          "0": "\\int\\frac{e^{2x}}{e^{2x}+1}dx",
+          "1": "+\\int\\frac{e^x}{1+e^{2x}}dx"
+        },
+        "why": "Split the numerator into two integrals."
+      },
+      {
+        "id": "c",
+        "d": ["s"],
+        "set": {
+          "0": "\\frac12\\int\\frac{2e^{2x}}{e^{2x}+1}dx"
+        },
+        "why": "Multiply and divide by 2 so the top is exactly (e^{2x} + 1)′."
+      },
+      {
+        "id": "f",
+        "d": ["c"],
+        "set": {
+          "0": "\\frac12\\ln\\left(e^{2x}+1\\right)"
+        },
+        "why": "∫ f′/f dx = ln|f|, and e^{2x} + 1 > 0."
+      },
+      {
+        "id": "u",
+        "d": ["s"],
+        "set": {
+          "1": "+\\Big[\\int\\frac{dt}{1+t^2}\\Big]_{t=e^x}"
+        },
+        "why": "e^{2x} = (eˣ)², and with t = eˣ, dt = eˣ dx is exactly the numerator."
+      },
+      {
+        "id": "a",
+        "d": ["u"],
+        "set": {
+          "1": "+\\mathrm{arctg}\\,e^x"
+        },
+        "why": "∫ 1/(1 + t²) dt = arctg t with t = eˣ."
+      }
+    ]
+  },
+  {
+    "name": "Arcsin, twice",
+    "src": "hard · slides 12, 19, 27",
+    "q": "\\int\\left(\\arcsin x+\\frac{\\arcsin x}{\\sqrt{1-x^2}}\\right)dx",
+    "segs": [
+      "\\int\\left(\\arcsin x+\\frac{\\arcsin x}{\\sqrt{1-x^2}}\\right)dx",
+      "",
+      ""
+    ],
+    "ans": "x\\arcsin x+\\sqrt{1-x^2}+\\frac{\\arcsin^2x}{2}+C",
+    "tiles": [
+      {
+        "id": "s",
+        "r": "s",
+        "t": ""
+      },
+      {
+        "id": "b",
+        "r": "b",
+        "t": "u=\\arcsin x,\\ dv=1\\,dx"
+      },
+      {
+        "id": "c",
+        "r": "c",
+        "t": "\\tfrac{x}{\\sqrt{1-x^2}}"
+      },
+      {
+        "id": "h",
+        "r": "h",
+        "t": "(1-x^2)^{-1/2}\\cdot(-2x)"
+      },
+      {
+        "id": "h2",
+        "r": "h",
+        "t": "\\arcsin x\\cdot\\tfrac{1}{\\sqrt{1-x^2}}"
+      },
+      {
+        "id": "a",
+        "r": "a",
+        "t": "\\arcsin x",
+        "bad": "arcsin x is what the table produces from 1/√(1 − x²), not something it integrates."
+      },
+      {
+        "id": "b2",
+        "r": "b",
+        "t": "u=\\tfrac{1}{\\sqrt{1-x^2}},\\ dv=\\arcsin x\\,dx",
+        "bad": "Integrating arcsin x is the very problem you’re solving, so it can’t be dv."
+      },
+      {
+        "id": "f",
+        "r": "f",
+        "t": "\\tfrac{x}{\\sqrt{1-x^2}}",
+        "bad": "f′/f needs f itself in the denominator, not its root. A root means generalized power."
+      },
+      {
+        "id": "u",
+        "r": "u",
+        "t": "u=1-x^2"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s",
+        "d": [],
+        "set": {
+          "0": "\\int\\arcsin x\\,dx",
+          "2": "+\\int\\arcsin x\\cdot\\frac{1}{\\sqrt{1-x^2}}dx"
+        },
+        "why": "Split into two integrals."
+      },
+      {
+        "id": "b",
+        "d": ["s"],
+        "set": {
+          "0": "x\\arcsin x",
+          "1": "-\\int\\frac{x}{\\sqrt{1-x^2}}dx"
+        },
+        "why": "Write arcsin x as 1 · arcsin x: u = arcsin x, dv = 1 dx."
+      },
+      {
+        "id": "c",
+        "d": ["b"],
+        "set": {
+          "1": "+\\frac12\\int\\left(1-x^2\\right)^{-1/2}\\cdot(-2x)\\,dx"
+        },
+        "why": "(1 − x²)′ = −2x. Multiply and divide by −2: −x = ½ · (−2x)."
+      },
+      {
+        "id": "h",
+        "d": ["c"],
+        "set": {
+          "1": "+\\sqrt{1-x^2}"
+        },
+        "why": "f = 1 − x², α = −½: ½ · f^(1/2) ÷ (1/2) = √f."
+      },
+      {
+        "id": "h2",
+        "d": ["s"],
+        "set": {
+          "2": "+\\frac{\\arcsin^2x}{2}"
+        },
+        "why": "f = arcsin x and f′ = 1/√(1 − x²), so ∫ f · f′ dx = f²/2."
+      }
+    ]
   }
 ]

@@ -279,3 +279,90 @@ exports[`share text snapshot: 17 Exponential fraction 3`] = `
 
 = e^x - ln(e^x + 1) + C"
 `;
+
+exports[`share text snapshot: 18 Going in circles 1`] = `"∫ e^(2x)sin x dx"`;
+
+exports[`share text snapshot: 18 Going in circles 2`] = `"\\frace^(2x)(2 sin x - cos x)5 + C"`;
+
+exports[`share text snapshot: 18 Going in circles 3`] = `
+"Integrle #18: Going in circles
+∫ e^(2x)sin x dx
+
+1. By parts on u = sin x, dv = e^(2x)dx: u = sin x, dv = e^{2x} dx, so v = ½e^{2x} by linear inner.
+2. By parts on u = cos x, dv = e^(2x)dx: Keep the same roles: u = cos x, dv = e^{2x} dx. Since (cos x)′ = −sin x, the original integral comes back.
+3. Rewrite: Call the integral I: I = ½e^{2x} sin x − ¼e^{2x} cos x − ¼I. Solve for I: (5/4)I = …, so I = e^{2x}(2 sin x − cos x)/5.
+
+= \\frace^(2x)(2 sin x - cos x)5 + C"
+`;
+
+exports[`share text snapshot: 19 Arctg, cubed 1`] = `"∫ x^2 arctg x dx"`;
+
+exports[`share text snapshot: 19 Arctg, cubed 2`] = `"(x^3)/3 arctg x - (x^2)/6 + 1/6 ln(1 + x^2) + C"`;
+
+exports[`share text snapshot: 19 Arctg, cubed 3`] = `
+"Integrle #19: Arctg, cubed
+∫ x^2 arctg x dx
+
+1. By parts on u = arctg x, dv = x^2dx: arctg x has a simple derivative, 1/(1 + x²), so it must be u. dv = x² dx gives v = x³/3.
+2. Constant multiple on (x^3)/(3(1 + x^2)): Pull the ⅓ out.
+3. Rewrite on (x^3)/(1 + x^2): x³ = x(1 + x²) − x, so x³/(1 + x²) = x − x/(1 + x²).
+4. Sum / difference on x - x/(1 + x^2): Split, and watch the sign: −⅓ · (−x/(1 + x²)) is positive.
+5. Power rule on x: ⅓ · x²/2 = x²/6.
+6. Constant multiple on x/(1 + x^2): Multiply and divide by 2 so the top is exactly (1 + x²)′.
+7. Logarithmic (f'/f) rule on 2x/(1 + x^2): ∫ f′/f dx = ln|f|, and 1 + x² is always positive.
+
+= (x^3)/3 arctg x - (x^2)/6 + 1/6 ln(1 + x^2) + C"
+`;
+
+exports[`share text snapshot: 20 Double trouble 1`] = `"∫((sin 2x)/(√(1 + sin^2x)) + tg x)dx"`;
+
+exports[`share text snapshot: 20 Double trouble 2`] = `"2√(1 + sin^2x) - ln|cos x| + C"`;
+
+exports[`share text snapshot: 20 Double trouble 3`] = `
+"Integrle #20: Double trouble
+∫((sin 2x)/(√(1 + sin^2x)) + tg x)dx
+
+1. Sum / difference: Split into two integrals.
+2. Rewrite on sin 2x: sin 2x = 2 sin x cos x, which is exactly (1 + sin² x)′. Write the root as a power.
+3. Generalized power on (1 + sin^2x)^(-1/2)·2 sin xcos x: f = 1 + sin² x, α = −½: f^(1/2) ÷ (1/2) = 2√f.
+4. Rewrite on tg x: tg x = sin x / cos x.
+5. Constant multiple on - 1: Pull out −1 so the top is exactly (cos x)′ = −sin x.
+6. Logarithmic (f'/f) rule on (-sin x)/(cos x): ∫ f′/f dx = ln|f| with f = cos x.
+
+= 2√(1 + sin^2x) - ln|cos x| + C"
+`;
+
+exports[`share text snapshot: 21 Hyperbolic disguise 1`] = `"∫\\frace^x + 1e^x + e^(-x) dx"`;
+
+exports[`share text snapshot: 21 Hyperbolic disguise 2`] = `"1/2 ln(e^(2x) + 1) + arctg e^x + C"`;
+
+exports[`share text snapshot: 21 Hyperbolic disguise 3`] = `
+"Integrle #21: Hyperbolic disguise
+∫\\frace^x + 1e^x + e^(-x) dx
+
+1. Rewrite: Multiply the top and bottom by eˣ to clear e⁻ˣ.
+2. Sum / difference: Split the numerator into two integrals.
+3. Constant multiple on \\tfrace^(2x)e^(2x) + 1: Multiply and divide by 2 so the top is exactly (e^{2x} + 1)′.
+4. Logarithmic (f'/f) rule on \\tfrac2e^(2x)e^(2x) + 1: ∫ f′/f dx = ln|f|, and e^{2x} + 1 > 0.
+5. Substitution on u = e^x: e^{2x} = (eˣ)², and with t = eˣ, dt = eˣ dx is exactly the numerator.
+6. Arc basic on 1/(1 + t^2): ∫ 1/(1 + t²) dt = arctg t with t = eˣ.
+
+= 1/2 ln(e^(2x) + 1) + arctg e^x + C"
+`;
+
+exports[`share text snapshot: 22 Arcsin, twice 1`] = `"∫(arcsin x + (arcsin x)/(√(1 - x^2)))dx"`;
+
+exports[`share text snapshot: 22 Arcsin, twice 2`] = `"xarcsin x + √(1 - x^2) + (arcsin^2x)/2 + C"`;
+
+exports[`share text snapshot: 22 Arcsin, twice 3`] = `
+"Integrle #22: Arcsin, twice
+∫(arcsin x + (arcsin x)/(√(1 - x^2)))dx
+
+1. Sum / difference: Split into two integrals.
+2. By parts on u = arcsin x, dv = 1 dx: Write arcsin x as 1 · arcsin x: u = arcsin x, dv = 1 dx.
+3. Constant multiple on x/(√(1 - x^2)): (1 − x²)′ = −2x. Multiply and divide by −2: −x = ½ · (−2x).
+4. Generalized power on (1 - x^2)^(-1/2)·(-2x): f = 1 − x², α = −½: ½ · f^(1/2) ÷ (1/2) = √f.
+5. Generalized power on arcsin x·1/(√(1 - x^2)): f = arcsin x and f′ = 1/√(1 − x²), so ∫ f · f′ dx = f²/2.
+
+= xarcsin x + √(1 - x^2) + (arcsin^2x)/2 + C"
+`;

@@ -1,6 +1,7 @@
 import { describe, expect, test } from "bun:test";
 import { initialState } from "../src/core/game";
 import { loadState, saveState, STORAGE_KEY } from "../src/core/storage";
+import { P } from "../src/data/puzzles";
 import type { GameState } from "../src/types";
 
 const fakeStore = (initial: Record<string, string> = {}) => {
@@ -53,7 +54,7 @@ describe("loadState", () => {
   });
 
   test("out-of-range pz gives the initial state", () => {
-    for (const pz of [-1, 17, 999, 1.5, "1", null])
+    for (const pz of [-1, P.length, 999, 1.5, "1", null])
       expect(loadState(withItem({ ...valid, pz }))).toEqual(initialState());
   });
 
